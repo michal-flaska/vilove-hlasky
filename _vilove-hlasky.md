@@ -419,3 +419,7 @@
 - ukazem ti germanskeho krokodila <3
 
 - majka sprav backflip
+
+- Podme rúbať stromy a variť polievku s noznicami
+
+- poďme zdieľať zubarov
